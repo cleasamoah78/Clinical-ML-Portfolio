@@ -1,2 +1,2 @@
 # Clinical-ML-Porfolio
-'Learning clinical machine learning on open perioperative data'. Choose Public so employers and supervisors can see it. Back Next
+Theatre nurse, 10 years scrub, MSc Al for Healthcare at Hull, this is 12-week clinical ML portfolio, and 'Open data only, no patient data.
